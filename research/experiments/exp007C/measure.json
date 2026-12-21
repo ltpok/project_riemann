@@ -1,0 +1,352 @@
+[
+ {
+  "d": 2,
+  "hyperbolic": true,
+  "delta": 1.0,
+  "min_log_gap": 0.540547369362002,
+  "log10_normdisc": 0.0,
+  "log10_normdisc_per_pair": 0.0,
+  "max_root_sensitivity": 3.7896087841739696,
+  "digits_to_certify": 2,
+  "root_range": [
+   -58.79565501945868,
+   -34.24431578952667
+  ]
+ },
+ {
+  "d": 3,
+  "hyperbolic": true,
+  "delta": 0.4912249557932898,
+  "min_log_gap": 0.3579099218884369,
+  "log10_normdisc": -1.2043875541326308,
+  "log10_normdisc_per_pair": -0.4014625180442103,
+  "max_root_sensitivity": 16.861389496189727,
+  "digits_to_certify": 3,
+  "root_range": [
+   -70.36598230253448,
+   -28.755082375687927
+  ]
+ },
+ {
+  "d": 4,
+  "hyperbolic": true,
+  "delta": 0.3138839394247818,
+  "min_log_gap": 0.28395735930835425,
+  "log10_normdisc": -3.5971565854268115,
+  "log10_normdisc_per_pair": -0.5995260975711352,
+  "max_root_sensitivity": 76.53310880146633,
+  "digits_to_certify": 4,
+  "root_range": [
+   -80.19340818736003,
+   -24.913213108405078
+  ]
+ },
+ {
+  "d": 5,
+  "hyperbolic": true,
+  "delta": 0.22755635302291505,
+  "min_log_gap": 0.24017247311473874,
+  "log10_normdisc": -7.225181754228066,
+  "log10_normdisc_per_pair": -0.7225181754228066,
+  "max_root_sensitivity": 299.71620893828225,
+  "digits_to_certify": 5,
+  "root_range": [
+   -88.94512125578848,
+   -22.030350917205613
+  ]
+ },
+ {
+  "d": 6,
+  "hyperbolic": true,
+  "delta": 0.17828636095199885,
+  "min_log_gap": 0.2108063146909403,
+  "log10_normdisc": -12.119018676910727,
+  "log10_normdisc_per_pair": -0.807934578460715,
+  "max_root_sensitivity": 1411.7906883558921,
+  "digits_to_certify": 5,
+  "root_range": [
+   -96.95182726870374,
+   -19.77106422985327
+  ]
+ },
+ {
+  "d": 7,
+  "hyperbolic": true,
+  "delta": 0.14622059692335107,
+  "min_log_gap": 0.1894052865847556,
+  "log10_normdisc": -18.299478749884372,
+  "log10_normdisc_per_pair": -0.871403749994494,
+  "max_root_sensitivity": 6195.936826868233,
+  "digits_to_certify": 6,
+  "root_range": [
+   -104.4023461625675,
+   -17.94569313826786
+  ]
+ },
+ {
+  "d": 8,
+  "hyperbolic": true,
+  "delta": 0.1235935015890841,
+  "min_log_gap": 0.17054782762450232,
+  "log10_normdisc": -25.781783301118974,
+  "log10_normdisc_per_pair": -0.9207779750399634,
+  "max_root_sensitivity": 24966.71555668263,
+  "digits_to_certify": 7,
+  "root_range": [
+   -111.41684819087448,
+   -16.43672195233384
+  ]
+ },
+ {
+  "d": 9,
+  "hyperbolic": true,
+  "delta": 0.1067286036329073,
+  "min_log_gap": 0.15474982277767652,
+  "log10_normdisc": -34.577677458382226,
+  "log10_normdisc_per_pair": -0.9604910405106173,
+  "max_root_sensitivity": 117044.64727916862,
+  "digits_to_certify": 7,
+  "root_range": [
+   -118.07740376703134,
+   -15.16660903072838
+  ]
+ },
+ {
+  "d": 10,
+  "hyperbolic": true,
+  "delta": 0.09365359905613636,
+  "min_log_gap": 0.14225506485641493,
+  "log10_normdisc": -44.69660363382369,
+  "log10_normdisc_per_pair": -0.9932578585294154,
+  "max_root_sensitivity": 494764.2017986173,
+  "digits_to_certify": 8,
+  "root_range": [
+   -124.44301679576651,
+   -14.081759148380101
+  ]
+ },
+ {
+  "d": 11,
+  "hyperbolic": true,
+  "delta": 0.08321197312282945,
+  "min_log_gap": 0.13207704715512333,
+  "log10_normdisc": -56.146396485487124,
+  "log10_normdisc_per_pair": -1.0208435724634022,
+  "max_root_sensitivity": 2095907.7790831593,
+  "digits_to_certify": 9,
+  "root_range": [
+   -130.55780027806549,
+   -13.143772498326934
+  ]
+ },
+ {
+  "d": 12,
+  "hyperbolic": true,
+  "delta": 0.0746787595103561,
+  "min_log_gap": 0.12359427789748688,
+  "log10_normdisc": -68.93371802542184,
+  "log10_normdisc_per_pair": -1.044450273112452,
+  "max_root_sensitivity": 9353410.27866984,
+  "digits_to_certify": 9,
+  "root_range": [
+   -136.4557656846625,
+   -12.324330905070944
+  ]
+ },
+ {
+  "d": 13,
+  "hyperbolic": true,
+  "delta": 0.06757526716477591,
+  "min_log_gap": 0.11589825423988946,
+  "log10_normdisc": -83.06434361179583,
+  "log10_normdisc_per_pair": -1.0649274822025108,
+  "max_root_sensitivity": 38689761.4257577,
+  "digits_to_certify": 10,
+  "root_range": [
+   -142.16379688270914,
+   -11.602047989246003
+  ]
+ },
+ {
+  "d": 14,
+  "hyperbolic": true,
+  "delta": 0.061571995701098926,
+  "min_log_gap": 0.1088702954533152,
+  "log10_normdisc": -98.54335786096024,
+  "log10_normdisc_per_pair": -1.0828940424281346,
+  "max_root_sensitivity": 167931417.99484298,
+  "digits_to_certify": 11,
+  "root_range": [
+   -147.70358475462905,
+   -10.96044544836677
+  ]
+ },
+ {
+  "d": 15,
+  "hyperbolic": true,
+  "delta": 0.05643429270424893,
+  "min_log_gap": 0.10283570932902451,
+  "log10_normdisc": -115.37529368002659,
+  "log10_normdisc_per_pair": -1.0988123207621578,
+  "max_root_sensitivity": 726797975.8462393,
+  "digits_to_certify": 11,
+  "root_range": [
+   -153.09293464018128,
+   -10.386606959761815
+  ]
+ },
+ {
+  "d": 16,
+  "hyperbolic": true,
+  "delta": 0.051990256797887775,
+  "min_log_gap": 0.0975873939708966,
+  "log10_normdisc": -133.56423398014687,
+  "log10_normdisc_per_pair": -1.1130352831678905,
+  "max_root_sensitivity": 2962710378.0884137,
+  "digits_to_certify": 12,
+  "root_range": [
+   -158.3466785228308,
+   -9.87025635168389
+  ]
+ },
+ {
+  "d": 17,
+  "hyperbolic": true,
+  "delta": 0.04811091435138251,
+  "min_log_gap": 0.09297325165191181,
+  "log10_normdisc": -153.11388807022044,
+  "log10_normdisc_per_pair": -1.1258374122810326,
+  "max_root_sensitivity": 13020379949.12784,
+  "digits_to_certify": 13,
+  "root_range": [
+   -163.4773288829425,
+   -9.403110424874173
+  ]
+ },
+ {
+  "d": 18,
+  "hyperbolic": true,
+  "delta": 0.044697505927989,
+  "min_log_gap": 0.088743932221916,
+  "log10_normdisc": -174.0276503595369,
+  "log10_normdisc_per_pair": -1.137435623264947,
+  "max_root_sensitivity": 55169978312.06702,
+  "digits_to_certify": 13,
+  "root_range": [
+   -168.49555838918278,
+   -8.978414706229502
+  ]
+ },
+ {
+  "d": 19,
+  "hyperbolic": true,
+  "delta": 0.041673064999583835,
+  "min_log_gap": 0.08472085823100341,
+  "log10_normdisc": -196.30864637434127,
+  "log10_normdisc_per_pair": -1.148003779966908,
+  "max_root_sensitivity": 226551169705.81256,
+  "digits_to_certify": 14,
+  "root_range": [
+   -173.41055899086228,
+   -8.590604086573423
+  ]
+ },
+ {
+  "d": 20,
+  "hyperbolic": true,
+  "delta": 0.03897668173656407,
+  "min_log_gap": 0.08112879067452522,
+  "log10_normdisc": -219.9597694654778,
+  "log10_normdisc_per_pair": -1.1576829971867253,
+  "max_root_sensitivity": 983916583358.29,
+  "digits_to_certify": 15,
+  "root_range": [
+   -178.23031553064118,
+   -8.235050575004996
+  ]
+ },
+ {
+  "d": 24,
+  "hyperbolic": true,
+  "delta": 0.03062063671630234,
+  "min_log_gap": 0.06966265731405281,
+  "log10_normdisc": -328.31679896988857,
+  "log10_normdisc_per_pair": -1.189553619456118,
+  "max_root_sensitivity": 306459797733665.8,
+  "digits_to_certify": 17,
+  "root_range": [
+   -196.68502081177542,
+   -7.06615260254672
+  ]
+ },
+ {
+  "d": 28,
+  "hyperbolic": true,
+  "delta": 0.024858008013862808,
+  "min_log_gap": 0.06116204797402032,
+  "log10_normdisc": -458.7833575973592,
+  "log10_normdisc_per_pair": -1.2137125862364,
+  "max_root_sensitivity": 9.257138134804357e+16,
+  "digits_to_certify": 20,
+  "root_range": [
+   -214.05269628987875,
+   -6.188526376820035
+  ]
+ },
+ {
+  "d": 32,
+  "hyperbolic": true,
+  "delta": 0.020680277613047714,
+  "min_log_gap": 0.05450322653038972,
+  "log10_normdisc": -611.4771828661903,
+  "log10_normdisc_per_pair": -1.2328169009399,
+  "max_root_sensitivity": 2.7742729228305277e+19,
+  "digits_to_certify": 22,
+  "root_range": [
+   -230.55573088179608,
+   -5.505169910802154
+  ]
+ },
+ {
+  "d": 36,
+  "hyperbolic": true,
+  "delta": 0.017536508351676073,
+  "min_log_gap": 0.049228313000061655,
+  "log10_normdisc": -786.4953062252683,
+  "log10_normdisc_per_pair": -1.2484052479766163,
+  "max_root_sensitivity": 8.06728163065937e+21,
+  "digits_to_certify": 25,
+  "root_range": [
+   -246.34859725278082,
+   -4.957916171715641
+  ]
+ },
+ {
+  "d": 40,
+  "hyperbolic": true,
+  "delta": 0.015101017386661008,
+  "min_log_gap": 0.044934249217579735,
+  "log10_normdisc": -983.9197560733716,
+  "log10_normdisc_per_pair": -1.2614355847094507,
+  "max_root_sensitivity": 2.2554114371210398e+24,
+  "digits_to_certify": 28,
+  "root_range": [
+   -261.54387982456836,
+   -4.509740682277404
+  ]
+ },
+ {
+  "d": 44,
+  "hyperbolic": true,
+  "delta": 0.013169544229233986,
+  "min_log_gap": 0.04136371565804538,
+  "log10_normdisc": -1203.8212270396734,
+  "log10_normdisc_per_pair": -1.2725382949679422,
+  "max_root_sensitivity": 6.365406262331555e+26,
+  "digits_to_certify": 30,
+  "root_range": [
+   -276.2267097351092,
+   -4.135945162741719
+  ]
+ }
+]

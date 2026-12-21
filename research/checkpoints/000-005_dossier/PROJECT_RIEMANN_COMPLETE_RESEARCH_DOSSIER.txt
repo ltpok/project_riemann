@@ -1,0 +1,486 @@
+PROJECT RIEMANN HỒ SƠ NGHIÊN CỨU TỔNG HỢP Phiên bản: 2026-12-20 Ngôn
+ngữ: Tiếng Việt Trạng thái: Đang nghiên cứu; chưa có chứng minh Giả
+thuyết Riemann.
+
+======================================================================
+0. MỤC ĐÍCH VÀ QUY TẮC NGHIÊN CỨU
+======================================================================
+
+Mục tiêu dài hạn: Tìm kiếm một chứng minh toán học hoàn chỉnh, nghiêm
+ngặt và có thể kiểm chứng cho Giả thuyết Riemann (RH). Nếu đạt được kết
+quả thực sự mới, chuẩn bị bản thảo có thể gửi tới cộng đồng toán học và
+Clay Mathematics Institute (CMI).
+
+Lưu ý: - CMI là tổ chức liên quan đến Millennium Prize; không phải
+MIT. - Hiện tại CHƯA có chứng minh RH trong dự án này. - Không được
+tuyên bố đã giải RH, đã tìm ra bước đột phá, hoặc đã có kết quả mới nếu
+chưa có chứng minh độc lập. - Phân biệt rõ: định lý đã biết; kết quả
+được trích từ tài liệu; giả thuyết nghiên cứu; thử nghiệm số; suy
+đoán. - Không biến kết quả tính toán hữu hạn thành chứng minh tổng
+quát. - Không dùng một mệnh đề tương đương RH như thể nó là một bước
+tiến độc lập nếu chưa tìm được cách kiểm chứng nó mà không giả định
+RH. - Khi một hướng thất bại, ghi rõ phạm vi thất bại và điều nó thực sự
+loại trừ. - Mọi kết quả phải có nguồn, phát biểu chính xác, giả thiết,
+chứng minh hoặc phương pháp kiểm tra, và trạng thái xác minh. - Không tự
+bịa nội dung tài liệu hoặc trích dẫn. Nếu chưa có bản paper trước mặt,
+phải nói rõ chưa đọc trực tiếp. - Giữ lại lịch sử các giả thuyết và phản
+ví dụ; không xóa các kết quả âm tính vì chúng giúp tránh lặp lại nghiên
+cứu.
+
+====================================================================== 1.
+CÂU HỎI KHỞI ĐẦU VÀ ĐỘNG CƠ
+======================================================================
+
+Câu hỏi nghiên cứu ban đầu:
+
+“Liệu có thể xây dựng những biểu diễn khác của Zeta nhằm làm lộ ra tính
+đối xứng quanh đường Re(s) = 1/2 không?”
+
+Gợi ý ban đầu: Thay vì chỉ nhìn từng giá trị riêng lẻ của ζ(s), hãy kết
+hợp s với 1-s để khai thác phương trình hàm.
+
+Kết luận của checkpoint đầu: Có thể xây dựng một hàm hoàn chỉnh, ξ(s),
+trong đó đối xứng s <-> 1-s được thể hiện trực tiếp và không còn hệ số
+lệch.
+
+Điểm cần nhớ: Làm lộ đối xứng không đồng nghĩa chứng minh mọi nghiệm nằm
+trên trục đối xứng. Đây là khoảng cách cốt lõi của dự án.
+
+======================================================================
+2. NỀN TẢNG TOÁN HỌC: ZETA, XI VÀ CÁC ĐỐI XỨNG
+======================================================================
+
+2.1. Hàm zeta Riemann
+
+Ban đầu, với Re(s) > 1:
+
+ζ(s) = Σ(n=1 đến ∞) 1/n^s.
+
+Sau đó ζ(s) được tiếp tục giải tích ra mặt phẳng phức, ngoại trừ cực đơn
+tại s=1.
+
+2.2. Hàm Xi hoàn chỉnh
+
+Định nghĩa:
+
+ξ(s) = (1/2) s(s-1) π^(-s/2) Γ(s/2) ζ(s).
+
+Các thừa số được chọn để xử lý cực tại s=1 và kết hợp các yếu tố trong
+phương trình hàm của ζ. Hàm ξ là hàm nguyên và thỏa mãn:
+
+ξ(s) = ξ(1-s).
+
+Đây là đối xứng chính xác quanh đường Re(s)=1/2.
+
+2.3. Đối xứng liên hợp
+
+Do ξ có tính thực (ξ(conjugate(s)) = conjugate(ξ(s))), nếu ρ là nghiệm
+thì conjugate(ρ) cũng là nghiệm.
+
+Kết hợp với phương trình hàm, nếu ρ là nghiệm thì các điểm liên quan sau
+cũng là nghiệm:
+
+ρ 1-ρ conjugate(ρ) 1-conjugate(ρ)
+
+Nếu ρ không nằm trên đường Re(s)=1/2 và không thuộc trường hợp đặc biệt
+trùng nhau, các nghiệm tạo thành bộ bốn đối xứng.
+
+Điều này KHÔNG loại trừ khả năng tồn tại nghiệm ngoài đường tới hạn.
+
+2.4. Đưa đường đối xứng về trục thực
+
+Đặt:
+
+Ξ(t) = ξ(1/2 + it).
+
+Với t thực, Ξ(t) là hàm thực và chẵn:
+
+Ξ(-t) = Ξ(t).
+
+Giả thuyết Riemann tương đương với phát biểu: Tất cả các nghiệm phức của
+hàm nguyên Ξ(z) đều nằm trên trục thực (z thực).
+
+Cẩn trọng: Ξ(t) là hàm thực khi t thực; điều này không có nghĩa Ξ(z) chỉ
+có nghiệm thực khi z được phép là số phức.
+
+2.5. Hàm Riemann–Siegel Z(t)
+
+Định nghĩa:
+
+Z(t) = exp(i θ(t)) ζ(1/2 + it),
+
+trong đó θ(t) là pha Riemann–Siegel thích hợp để Z(t) thực với t thực.
+
+Z(t) hữu ích cho tính toán số trên critical line. Việc dò nghiệm thực
+của Z(t) chỉ kiểm tra các nghiệm nằm trên critical line; tự nó không
+loại trừ nghiệm của ζ nằm ngoài đường đó.
+
+2.6. Tích Hadamard
+
+Hàm ξ là hàm nguyên bậc hữu hạn và có biểu diễn tích theo các nghiệm.
+Một dạng biểu diễn phải xử lý đúng các nhân tử hội tụ, chẳng hạn các
+nhân tử chuẩn hóa kiểu:
+
+E_1(w) = (1-w) exp(w).
+
+Không được viết tích đơn giản:
+
+ξ(s) = ξ(0) Πρ (1-s/ρ)
+
+mà bỏ qua các vấn đề hội tụ/chuẩn hóa.
+
+Đối xứng ξ(s)=ξ(1-s) khiến cấu trúc nghiệm có các cặp đối xứng, nhưng
+việc ghép cặp không chứng minh các nghiệm nằm trên critical line.
+
+======================================================================
+3. BỨC TƯỜNG CỐT LÕI
+======================================================================
+
+Bức tường không phải là việc tìm ra đối xứng. Đối xứng đã được biểu diễn
+chính xác.
+
+Bức tường là:
+
+Vì sao mọi nghiệm không tầm thường của ζ(s), tương đương mọi nghiệm của
+ξ(s), lại phải nằm trên đường Re(s)=1/2?
+
+Đối xứng chỉ nói rằng nghiệm ngoài đường tới hạn, nếu tồn tại, sẽ đi kèm
+với các nghiệm đối xứng. Đối xứng không tự cấm các bộ nghiệm đó.
+
+Vì vậy, bất kỳ hướng chứng minh nào cũng phải cung cấp một cơ chế mạnh
+hơn tính đối xứng đơn thuần.
+
+======================================================================
+4. CHECKPOINT 005 — FOURIER REPRESENTATION VÀ TÍNH DƯƠNG
+======================================================================
+
+4.1. Câu hỏi nghiên cứu
+
+Liệu có thể tìm một tính chất cấu trúc của kernel Fourier trong biểu
+diễn của Riemann Xi, mạnh hơn tính dương thông thường, đủ để buộc biến
+đổi Fourier tương ứng chỉ có nghiệm thực?
+
+Một dạng biểu diễn thường được nghiên cứu:
+
+Ξ(t) = ∫_0^∞ Φ(u) cos(tu) du,
+
+với kernel Φ liên hệ tới hàm Jacobi theta và các biến đổi của nó.
+
+Cần xác minh chính xác quy ước biến, chuẩn hóa và biểu thức Φ từ một
+nguồn toán học cụ thể trước khi dùng trong chứng minh.
+
+4.2. Cảnh báo quan trọng
+
+Kernel dương không tự động kéo theo biến đổi Fourier chỉ có nghiệm thực.
+
+Cần phân biệt: - positivity (tính dương điểm một); - positive
+definiteness (tính xác định dương); - total positivity (tính dương toàn
+phần); - các điều kiện Laguerre/Pólya và lớp Laguerre–Pólya.
+
+Đây không phải các khái niệm tương đương.
+
+4.3. Tóm tắt tài liệu Romik do người nghiên cứu cung cấp
+
+Người nghiên cứu báo cáo đã đọc trực tiếp file paper của Dan Romik và
+tóm tắt các điểm sau. Trong hồ sơ này, các chi tiết dưới đây được lưu
+như dữ liệu nghiên cứu do người dùng cung cấp; cần đối chiếu lại bản
+paper gốc, số trang, phát biểu và phép tính trước khi trích dẫn chính
+thức.
+
+A. Bối cảnh lịch sử: - Pólya đặt bài toán về việc đặc trưng hóa các
+kernel có biến đổi Fourier thuộc lớp Laguerre–Pólya. - Theo phần tóm
+tắt, Csordas (2013) nhấn mạnh chưa có điều kiện cần-và- đủ tường minh,
+dễ kiểm tra cho kernel tổng quát; các bất đẳng thức Laguerre là điều
+kiện cần nhưng nói chung không đủ. - Cần kiểm tra chính xác phạm vi phát
+biểu và các giả thiết của những tài liệu lịch sử này.
+
+B. Dòng Pólya–de Bruijn / hằng số de Bruijn–Newman: - Có một họ biến đổi
+liên quan đến việc nhân kernel với exp(λx²). - Pólya/de Bruijn thiết lập
+các tính chất bảo toàn hyperbolicity theo tham số. - Rodgers–Tao (2020)
+chứng minh Λ ≥ 0 vô điều kiện. - Polymath15 đưa ra cận trên Λ ≤ 0.22
+trong kết quả được báo cáo là đã bình duyệt. - RH tương đương với Λ =
+0. - Các con số và trạng thái xuất bản phải được kiểm tra lại theo bài
+báo gốc và phiên bản cuối cùng trước khi đưa vào bản thảo.
+
+C. Khai triển Hermite: - Có khai triển của Ξ theo các đa thức Hermite
+với hệ số dương. - Theo tóm tắt người dùng, Romik (Định lý 2.9) chỉ ra
+dòng Poisson gắn với cơ sở Hermite tương ứng với dòng Pólya–de Bruijn
+dưới một tham số hóa khác. - Bài học: một biểu diễn mới có thể chỉ là
+cách viết lại cùng một cấu trúc, không cung cấp thông tin toán học độc
+lập.
+
+D. Các cơ sở Meixner–Pollaczek và continuous Hahn: - Paper Romik được
+báo cáo là xây dựng các khai triển mới theo hai họ đa thức trực giao f_n
+và g_n. - Các trọng số trực giao liên quan tới |Γ(3/4+ix)|² và
+|Γ(3/4+ix)|⁴. - Các hệ số khai triển c_{2n}, d_{2n} được báo cáo là
+dương. - Đây là cấu trúc đáng nghiên cứu vì nó gắn với Γ-factor xuất
+hiện trong hàm ξ, thay vì chỉ dùng trọng số Gauss.
+
+E. Phản ví dụ ở Mệnh đề 3.9: Theo tóm tắt người dùng, Romik xét:
+
+P(t) = (t-2)(t-2.01)(t-4),
+
+là đa thức có ba nghiệm thực, khai triển trong cơ sở f_n(t/2), rồi xét
+dòng Poisson tại hai tham số được báo cáo là τ₁=0.1 và τ₂=-0.05. Cả hai
+hướng đều làm xuất hiện nghiệm không thực.
+
+Ý nghĩa được báo cáo: Tính dương của hệ số trong cơ sở f_n không đủ để
+tạo ra một nguyên lý bảo toàn hyperbolicity tương tự dòng
+Hermite/Pólya–de Bruijn.
+
+Phải kiểm tra trực tiếp Mệnh đề 3.9 trong paper: - định nghĩa chính xác
+f_n; - chuẩn hóa biến t/2; - định nghĩa dòng Poisson; - giá trị tham
+số; - cách xác định nghiệm không thực; - liệu ví dụ chỉ loại trừ các
+tham số cụ thể hay một phát biểu tổng quát hơn.
+
+Không được suy rộng phản ví dụ ở hai tham số thành kết luận rằng mọi
+tham số rời rạc đều thất bại.
+
+F. Ví dụ đồ chơi trong Final Remarks: Theo tóm tắt người dùng, Romik nêu
+một khai triển liên quan tới Σ(-1)^n α^(2n) g_{2n}(t), α trong (0,1), và
+không xác định được đầy đủ giá trị α nào khiến hàm chỉ có nghiệm thực.
+
+Cần đọc đúng nguyên văn và xác minh phạm vi câu hỏi.
+
+G. Dimitrov–Xu (2019): Theo tóm tắt người dùng, công trình này đưa ra
+một điều kiện cần-và-đủ cho một lớp biến đổi Fourier có chứa Ξ(z), thông
+qua tính trù mật của các phép tịnh tiến của một hàm tương quan trong
+L¹(R).
+
+Khi áp dụng cho Ξ, điều kiện cần-và-đủ trở thành một điều kiện tương
+đương với RH. Do đó nó không tự động là một tiêu chuẩn độc lập, dễ kiểm
+tra, có thể giải quyết RH.
+
+Cần kiểm tra chính xác tên bài báo, định lý, giả thiết và dạng phát biểu
+trong nguồn gốc.
+
+4.4. Kết luận tạm thời của checkpoint 005
+
+Chưa tìm được điều kiện độc lập, dễ kiểm chứng và đủ mạnh để buộc mọi
+nghiệm của Ξ phải thực.
+
+Các bài học: - Tính dương đơn giản là chưa đủ. - Các bất đẳng thức kiểu
+Laguerre có thể là điều kiện cần nhưng không đủ trong bối cảnh tổng
+quát. - Một khai triển có hệ số dương không tự động tạo ra bảo toàn
+hyperbolicity. - Một điều kiện cần-và-đủ tương đương RH có thể chỉ là
+một cách mã hóa lại RH, không phải lời giải. - Cần tìm cơ chế cấu trúc
+mới hoặc một cách kiểm chứng độc lập.
+
+======================================================================
+5. CHECKPOINT 006 — DISCRETE HYPERBOLICITY PRESERVATION
+======================================================================
+
+Trạng thái: Được chọn làm hướng nghiên cứu tiếp theo; CHƯA có kết quả.
+
+5.1. Câu hỏi cụ thể từ Final Remarks của Romik
+
+Theo tóm tắt người dùng, paper đặt ra câu hỏi liệu có tồn tại một tham
+số rời rạc cố định 0 < r₀ < 1 sao cho một phép co hệ số trong cơ sở
+Meixner–Pollaczek bảo toàn tính hyperbolic theo một chiều.
+
+Dạng sơ đồ:
+
+P(t) = Σ a_k f_k(t)
+
+P_{r₀}(t) = Σ a_k r₀^k f_k(t).
+
+Cần lấy chính xác phát biểu từ paper trước khi nghiên cứu. Không được tự
+ý coi biểu thức trên là bản chép nguyên văn hay chuẩn hóa chính thức của
+Romik.
+
+Câu hỏi cần xác định: Nếu P_{r₀} chỉ có nghiệm thực, có suy ra P chỉ có
+nghiệm thực không, hay Romik hỏi chiều ngược lại? Cần đọc nguyên văn để
+tránh đảo chiều logic.
+
+5.2. Vì sao hướng rời rạc đáng xem xét?
+
+Phản ví dụ Mệnh đề 3.9, theo tóm tắt, liên quan tới dòng Poisson liên
+tục và các tham số cụ thể. Nó không tự động loại trừ khả năng tồn tại
+một tham số rời rạc cố định r₀ với một tính chất bảo toàn riêng.
+
+Câu hỏi rời rạc yếu hơn câu hỏi bảo toàn cho mọi thời điểm của dòng liên
+tục, nhưng vẫn có thể chứa một cấu trúc toán học đáng nghiên cứu.
+
+5.3. Nhiệm vụ nghiên cứu
+
+Nhiệm vụ 1 — Đọc nguồn: - Lấy đúng Final Remarks (3) của paper Romik. -
+Ghi số trang, công thức, ký hiệu và chiều kéo theo. - Xác minh chính xác
+kỹ thuật biorthogonal của Iserles–Saff được Romik gợi ý và tài liệu gốc
+liên quan.
+
+Nhiệm vụ 2 — Định nghĩa toán học: - Xác định chính xác cơ sở f_n. - Xác
+định không gian đa thức/hàm đang xét. - Xác định phép toán T_r: a_k ->
+r^k a_k. - Định nghĩa hyperbolic: mọi nghiệm đều thực, có tính đến
+bội. - Làm rõ điều kiện hữu hạn hay vô hạn của chuỗi. - Làm rõ chuẩn hóa
+biến và hệ số.
+
+Nhiệm vụ 3 — Kiểm tra các trường hợp nhỏ: - Tính ma trận chuyển cơ sở
+cho bậc thấp. - Tính nghiệm của P và T_r(P). - Tìm các miền hệ số mà
+tính hyperbolic được bảo toàn. - Dùng số học chính xác hoặc khoảng có
+chứng nhận khi có thể. - Không dùng số dấu phẩy động gần nghiệm kép để
+kết luận thiếu kiểm soát.
+
+Nhiệm vụ 4 — Tìm chứng minh hoặc phản ví dụ: - Tìm điều kiện trên r₀ và
+cơ sở f_n đủ để T_{r₀} bảo toàn hyperbolicity theo chiều paper yêu
+cầu. - Nếu không tồn tại r₀, tìm phản ví dụ tổng quát cho mọi r₀ trong
+(0,1), hoặc chứng minh không thể có tham số như vậy. - Phân biệt phản ví
+dụ cho một r cụ thể với phản ví dụ loại trừ mọi r.
+
+Nhiệm vụ 5 — Đánh giá mức liên quan đến RH: Ngay cả nếu tìm được một
+định lý bảo toàn cho cơ sở f_n, phải chứng minh nó áp dụng được cho
+chính hệ số khai triển của Ξ và đúng chiều cần thiết để suy ra RH. Một
+định lý cho mọi đa thức hữu hạn chưa chắc tự động áp dụng cho chuỗi vô
+hạn của Ξ.
+
+5.4. Tiêu chuẩn nghiệm thu checkpoint 006
+
+Chỉ đánh dấu hoàn thành khi có một trong các kết quả: A. Định lý bảo
+toàn với giả thiết đầy đủ và chứng minh. B. Phản ví dụ tổng quát với lập
+luận áp dụng cho mọi tham số thuộc miền đang xét. C. Một định lý giới
+hạn/không thể tồn tại được chứng minh. D. Nếu chưa giải được, có một bản
+đồ chính xác về các trường hợp đã kiểm tra, không tuyên bố quá mức.
+
+======================================================================
+6. HƯỚNG PHỤ: HẰNG SỐ DE BRUIJN–NEWMAN
+======================================================================
+
+Đây là hướng nghiên cứu phụ, không phải checkpoint chính hiện tại.
+
+Tổng quan: - Hằng số Λ đo ngưỡng trong một họ biến đổi liên quan tới
+tính hyperbolicity. - RH tương đương Λ=0. - Các cận dưới/cận trên đã
+biết tạo ra một khoảng cho Λ. - Việc siết khoảng bằng tính toán số có
+thể là tiến triển, nhưng không tự động chứng minh Λ=0. - Các preprint
+chưa bình duyệt phải được tách riêng khỏi kết quả đã bình duyệt.
+
+Không đưa các con số cập nhật vào báo cáo chính thức nếu chưa kiểm tra
+nguồn xuất bản, ngày, trạng thái bình duyệt và phát biểu chính xác.
+
+======================================================================
+7. CÁC HƯỚNG KHÁC ĐÃ ĐƯỢC NHẮC ĐẾN
+======================================================================
+
+7.1. Hilbert–Pólya
+
+Ý tưởng tổng quát: Tìm một toán tử tự liên hợp mà phổ của nó tương ứng
+với phần ảo của các nghiệm không tầm thường. Vì phổ của toán tử tự liên
+hợp là thực, một cấu trúc như vậy có thể dẫn tới RH nếu mối liên hệ được
+thiết lập đủ chặt chẽ.
+
+Trạng thái: Mới được nhắc đến như hướng xa hơn. Chưa xây dựng toán tử,
+chưa có định lý, chưa phải kết quả của dự án.
+
+7.2. Tích Hadamard và phân bố nghiệm
+
+Có thể tiếp tục khảo sát: - cấu trúc ghép cặp nghiệm; - hệ số của tích
+chuẩn hóa; - quan hệ giữa tăng trưởng của ξ và phân bố nghiệm; - điều gì
+có thể suy ra từ các moment hoặc tổng đối xứng của nghiệm.
+
+Không được suy luận rằng ghép cặp đối xứng buộc từng nghiệm nằm trên
+critical line.
+
+======================================================================
+8. SỔ ĐĂNG KÝ KẾT QUẢ VÀ TRẠNG THÁI
+======================================================================
+
+ĐÃ THIẾT LẬP / NỀN TẢNG CHUẨN: - Định nghĩa ξ(s). - Phương trình hàm
+ξ(s)=ξ(1-s). - Định nghĩa Ξ(t)=ξ(1/2+it). - Ξ(t) thực và chẵn với t
+thực. - RH tương đương với mọi zero của Ξ(z) đều thực. - Đối xứng liên
+hợp và đối xứng qua critical line tạo cấu trúc nghiệm đối xứng.
+
+ĐƯỢC NGƯỜI DÙNG BÁO CÁO TỪ PAPER ROMIK, CẦN ĐỐI CHIẾU NGUỒN: - Định lý
+2.9 và quan hệ Hermite/Poisson với dòng Pólya–de Bruijn. - Khai triển
+Meixner–Pollaczek và continuous Hahn. - Mệnh đề 3.9 và đa thức phản ví
+dụ. - Final Remarks về tham số rời rạc r₀. - Ví dụ đồ chơi liên quan
+g_n. - Tóm tắt kết quả Dimitrov–Xu.
+
+CHƯA ĐƯỢC CHỨNG MINH: - RH. - Có một tham số r₀ bảo toàn hyperbolicity
+theo câu hỏi Romik. - Kernel Fourier của Ξ thỏa total positivity theo
+cách đủ để suy ra RH. - Một toán tử Hilbert–Pólya phù hợp đã được xây
+dựng. - Bất kỳ điều kiện độc lập, dễ kiểm chứng nào đủ để chứng minh RH.
+
+======================================================================
+9. QUY TRÌNH LÀM VIỆC CHO MỖI CHECKPOINT
+======================================================================
+
+Mỗi checkpoint mới phải có cấu trúc:
+
+1.  Câu hỏi chính xác.
+2.  Định nghĩa và giả thiết.
+3.  Kết quả đã biết từ tài liệu gốc.
+4.  Phần nào là suy luận của nhóm nghiên cứu.
+5.  Thử nghiệm tính toán (nếu có).
+6.  Chứng minh hoặc phản ví dụ.
+7.  Phản biện độc lập: tìm lỗi, trường hợp biên, giả thiết bị thiếu.
+8.  Kết luận đúng phạm vi.
+9.  Tài liệu tham khảo đầy đủ.
+10. Câu hỏi tiếp theo.
+
+Vai trò phản biện: - Researcher: đề xuất cấu trúc, định lý, phép biến
+đổi. - Skeptic: cố tìm phản ví dụ, lỗi logic, điều kiện thiếu. -
+Verifier: kiểm tra đại số, giải tích, tính toán số và hình thức hóa.
+
+Không chấp nhận câu “có vẻ đúng” làm kết luận.
+
+======================================================================
+10. TÀI LIỆU VÀ NGUỒN CẦN QUẢN LÝ
+======================================================================
+
+Các tài liệu/tên công trình đã xuất hiện trong trao đổi: - Dan Romik,
+paper về khai triển của hàm Riemann Xi theo các cơ sở đa thức trực giao
+(cần xác nhận tiêu đề, phiên bản và thông tin xuất bản từ file gốc). -
+Csordas (2013), thảo luận về các điều kiện liên quan tới Laguerre–Pólya
+và bài toán Pólya (cần xác nhận bài cụ thể). - Rodgers–Tao (2020), kết
+quả về hằng số de Bruijn–Newman. - Polymath15, kết quả cận trên cho hằng
+số de Bruijn–Newman. - Dimitrov–Xu (2019), điều kiện liên quan tới biến
+đổi Fourier và bài toán Pólya (cần xác nhận tiêu đề và phát biểu định
+lý). - Iserles–Saff, kỹ thuật biorthogonal được Romik gợi ý (cần xác
+định tài liệu cụ thể).
+
+Quy tắc thư mục: - Ghi tên tác giả, tiêu đề, năm, tạp chí/preprint,
+DOI/arXiv nếu có. - Lưu bản PDF gốc và checksum/phiên bản nếu dự án cần
+tái lập. - Mỗi khẳng định quan trọng phải trỏ tới định lý/trang cụ
+thể. - Không dùng bản tóm tắt thứ cấp thay cho định lý gốc khi đang
+chứng minh một mệnh đề kỹ thuật.
+
+======================================================================
+11. TRẠNG THÁI HIỆN TẠI VÀ ĐIỂM TIẾP TỤC
+======================================================================
+
+Trạng thái hiện tại: Checkpoint 005 đã xác định được giới hạn của các
+lập luận dựa trên tính dương và các khai triển trực giao, theo phần tóm
+tắt paper Romik do người dùng cung cấp.
+
+Checkpoint 006 được chọn: Discrete Hyperbolicity Preservation trong cơ
+sở Meixner–Pollaczek.
+
+Việc đầu tiên khi tiếp tục: Đọc trực tiếp Final Remarks (3) trong file
+Romik mà người dùng nói đã upload; chép chính xác câu hỏi về r₀, xác
+định đúng chiều kéo theo, sau đó mới tiến hành chứng minh hoặc phản ví
+dụ.
+
+Không được: - quay lại giải thích ξ(s) từ đầu trừ khi cần cho một bước
+kỹ thuật; - tự ý đổi hướng sang Hilbert–Pólya; - tuyên bố Mệnh đề 3.9
+loại trừ mọi r₀ nếu paper không chứng minh vậy; - coi checkpoint 006 đã
+có kết quả; - giả vờ đã truy cập được file Romik nếu file không có trong
+phiên làm việc hiện tại.
+
+Mục tiêu của lần tiếp theo: Khôi phục paper Romik, kiểm tra nguyên văn
+Final Remarks (3), rồi bắt đầu checkpoint 006 bằng một phát biểu toán
+học chính xác.
+
+======================================================================
+12. TUYÊN BỐ TRUNG THỰC KHOA HỌC
+======================================================================
+
+Đây là hồ sơ tổ chức nghiên cứu và khôi phục ngữ cảnh. Nó không phải một
+bài báo chứng minh RH, không xác nhận tính mới của bất kỳ kết quả nào,
+và không thay thế việc đọc các nguồn gốc.
+
+Phần nền tảng về ξ, Ξ và đối xứng là kiến thức toán học chuẩn. Các chi
+tiết paper Romik, Dimitrov–Xu, Csordas, Rodgers–Tao, Polymath15 và
+Iserles–Saff được ghi với trạng thái xác minh riêng như nêu trên.
+
+Mọi tuyên bố mới phải được chứng minh và kiểm tra độc lập trước khi công
+bố hoặc gửi cho bất kỳ tổ chức nào.
+
+KẾT THÚC HỒ SƠ PROJECT RIEMANN — CHECKPOINT 006 ĐANG CHỜ TRIỂN KHAI

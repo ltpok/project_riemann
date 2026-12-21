@@ -1,0 +1,4 @@
+sympy==1.12
+mpmath==1.2.1
+numpy==1.26.4
+scipy==1.11.4

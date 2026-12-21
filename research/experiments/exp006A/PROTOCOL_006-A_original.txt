@@ -1,0 +1,266 @@
+EXPERIMENT 006-A — DISCRETE HYPERBOLICITY PRESERVATION
+Project: Riemann Hypothesis Research
+Status: Experimental protocol — not a proof
+Checkpoint: 006-A
+Date: 2026-12-20
+
+======================================================================
+1. PURPOSE
+======================================================================
+
+Investigate whether coefficient contraction in the Meixner–Pollaczek
+basis can preserve real-rootedness (hyperbolicity), and whether a
+degree-dependent threshold r_0(n) appears to decrease as the degree n
+increases.
+
+The experiment is motivated by the discrete hyperbolicity-preservation
+question raised in Checkpoint 006.
+
+IMPORTANT:
+This experiment is exploratory. Numerical observations for finitely
+many polynomials or degrees do not prove a universal theorem and do
+not prove or disprove the Riemann Hypothesis.
+
+======================================================================
+2. MATHEMATICAL OBJECT
+======================================================================
+
+Start with a polynomial represented in the relevant basis:
+
+    P(t) = sum_{k=0}^n a_k f_k(t)
+
+Apply coefficient contraction:
+
+    T_r[P](t) = P_r(t) = sum_{k=0}^n a_k r^k f_k(t)
+
+where 0 < r < 1.
+
+The exact definition and normalization of f_k must be taken from the
+Romik paper being studied. Before interpreting any result, verify:
+
+  [ ] The precise definition of f_k.
+  [ ] The parameter(s) of the Meixner–Pollaczek family.
+  [ ] The variable normalization (for example, f_k(t) or f_k(t/2)).
+  [ ] The exact coefficient-contraction map used in the paper.
+  [ ] The direction of the proposed implication.
+
+Do not silently replace the paper's basis with monomials, Hermite
+polynomials, or another orthogonal-polynomial family.
+
+A key logical distinction:
+
+  A. P is hyperbolic => T_r[P] is hyperbolic.
+  B. T_r[P] is hyperbolic => P is hyperbolic.
+
+These are different statements. Establish which direction is under
+investigation from the source text before drawing conclusions.
+
+======================================================================
+3. EXPERIMENT 006-A.1 — EXACT CHECK AT r = 1/2
+======================================================================
+
+Goal:
+Recheck the proposed counterexample at r = 1/2 using exact arithmetic.
+
+Procedure:
+
+1. Record the original polynomial P and all basis coefficients a_k.
+2. Confirm that every coefficient is exact (preferably rational).
+3. Construct T_(1/2)[P] exactly:
+       T_(1/2)[P](t) = sum a_k (1/2)^k f_k(t)
+4. Expand into an exact polynomial in t, if the basis permits this.
+5. Certify the number and multiplicities of real roots of P.
+6. Certify the number and multiplicities of real roots of T_(1/2)[P].
+7. If the transformed polynomial is not hyperbolic, provide an exact
+   certificate of at least one nonreal root or an exact real-root
+   count showing fewer than n real roots (counted with multiplicity).
+
+Preferred certification methods:
+  - Sturm sequences over the rationals;
+  - exact factorization over Q where possible;
+  - exact algebraic-number isolation;
+  - another rigorously certified real-root counting method.
+
+Do not treat floating-point root approximations alone as proof.
+Numerical roots can be useful for exploration, but exact certification
+is needed for a counterexample claim.
+
+Record:
+  Original P(t):
+  Basis coefficients:
+  Exact transformed polynomial:
+  Root certificate for P:
+  Root certificate for T_(1/2)[P]:
+  Conclusion:
+
+======================================================================
+4. EXPERIMENT 006-A.2 — DEGREE SWEEP n = 3,...,10
+======================================================================
+
+Goal:
+Explore whether an apparent threshold r_0(n) changes with degree.
+
+For each degree n = 3, 4, ..., 10:
+
+1. Specify the family of hyperbolic test polynomials being sampled.
+2. Generate or select polynomials with exact coefficients.
+3. Verify that each original polynomial is hyperbolic.
+4. Apply T_r using the exact basis and normalization.
+5. Test a documented grid of r values in (0,1).
+6. Locate transitions between hyperbolicity and non-hyperbolicity.
+7. Refine any apparent transition using exact or certified methods.
+8. Save every counterexample, including its exact coefficients.
+
+Suggested result table:
+
+    n | test family | number tested | r values tested |
+      | first failure observed | certified? | notes
+
+Do not report a single r_0(n) without defining exactly what it means.
+
+There are two fundamentally different notions:
+
+  (I) Sample-dependent threshold:
+      A threshold observed for one chosen polynomial or a finite
+      collection of sampled polynomials.
+
+  (II) Uniform degree-n threshold:
+      A value that works for every hyperbolic polynomial of degree n
+      in the specified basis and coefficient class.
+
+A finite random search can provide evidence for (I), but cannot
+establish (II). To establish a uniform threshold requires a proof with
+the appropriate universal quantifier.
+
+======================================================================
+5. RANDOM TESTING — REQUIREMENTS
+======================================================================
+
+If random polynomials are used:
+
+  - State the distribution used to generate coefficients.
+  - State whether coefficients are integers, rationals, or floats.
+  - State how hyperbolicity of the input polynomial is guaranteed or
+    certified.
+  - State the number of trials for each degree.
+  - Fix and record random seeds for reproducibility.
+  - Preserve every counterexample exactly.
+  - Avoid selecting only successful or visually interesting runs.
+
+Randomly choosing coefficients and then hoping the polynomial is
+hyperbolic is not equivalent to sampling from a well-defined family
+of hyperbolic polynomials.
+
+A test using ordinary monomial coefficients is not automatically a
+test of the Meixner–Pollaczek-basis operator. The basis coefficients
+and the transformation must match the mathematical question.
+
+======================================================================
+6. INTERPRETATION RULES
+======================================================================
+
+A certified example where P is hyperbolic but T_r[P] is not
+hyperbolic disproves the corresponding preservation claim for that
+specific r and that specified polynomial class.
+
+It does NOT, by itself, prove:
+
+  - that no other r can work;
+  - that no degree-dependent threshold exists;
+  - that all coefficient contractions fail;
+  - that the relevant infinite expansion for Xi behaves the same way;
+  - or anything decisive about RH.
+
+Likewise, observing no counterexample in degrees 3 through 10 does
+NOT prove a universal preservation theorem.
+
+If an apparent threshold decreases with n, the result is a useful
+conjectural pattern. It becomes a theorem only after proving the
+quantified statement for the full polynomial class.
+
+A theorem for all finite polynomials also does not automatically
+transfer to the infinite expansion of Xi. Convergence, domain,
+operator continuity, and the direction of the implication must all
+be addressed.
+
+======================================================================
+7. REPRODUCIBILITY CHECKLIST
+======================================================================
+
+Before submitting results, include:
+
+  [ ] Exact source definition of f_k and its normalization.
+  [ ] Exact statement of the operator T_r.
+  [ ] Exact logical direction being tested.
+  [ ] Python script and software/library versions.
+  [ ] Random seed(s), if applicable.
+  [ ] Exact coefficients of every claimed counterexample.
+  [ ] Exact transformed polynomial(s).
+  [ ] Certified real-root counts or certificates.
+  [ ] Definition of the reported threshold.
+  [ ] Clear separation of observations, conjectures, and proofs.
+
+======================================================================
+8. REPORT TEMPLATE
+======================================================================
+
+EXPERIMENT 006-A — RESULTS REPORT
+
+A. Source and definitions
+   Paper/version:
+   Definition of f_k:
+   Variable normalization:
+   Operator T_r:
+   Implication tested:
+
+B. Exact r = 1/2 check
+   Original polynomial:
+   Basis coefficients:
+   Transformed polynomial:
+   Certificate for original roots:
+   Certificate for transformed roots:
+   Result:
+
+C. Degree sweep
+   Degree n:
+   Test family:
+   Number of trials:
+   r-grid:
+   First observed failure:
+   Exact/certified evidence:
+   Counterexample:
+
+D. Pattern
+   Does the observed threshold appear to decrease with n?
+   What evidence supports this?
+   What alternative explanations remain?
+
+E. Limitations
+   Which claims are only numerical?
+   Which claims are exactly certified?
+   What has not been established?
+
+F. Next mathematical step
+   Can the observation be generalized?
+   Is there a known theorem or counterexample relevant to the operator?
+   What would be required to prove a uniform statement?
+
+======================================================================
+9. CURRENT RESEARCH POSITION
+======================================================================
+
+Checkpoint 006-A is an experimental investigation of discrete
+hyperbolicity preservation in the Meixner–Pollaczek basis.
+
+The immediate tasks are:
+
+  1. Recheck r = 1/2 with exact arithmetic.
+  2. Run a reproducible degree sweep for n = 3,...,10.
+  3. Distinguish sample-dependent observations from uniform
+     degree-n claims.
+  4. Verify all definitions and normalizations against the source.
+  5. Return exact counterexamples or certified root counts.
+
+No conclusion about RH follows from this experiment alone.
+
+END OF EXPERIMENT 006-A
